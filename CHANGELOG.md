@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.4](https://github.com/VainJoker/raywarden/compare/v0.1.3...v0.1.4) - 2026-12-03
+
+### Other
+
+- *(deps-dev)* bump wrangler from 4.166.0 to 4.169.1
+
 ## [0.1.3](https://github.com/VainJoker/raywarden/compare/v0.1.2...v0.1.3) - 2026-11-26
 
 ### Other
